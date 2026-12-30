@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <title>Abhinath A S portfolio</title>
+  <meta name="claude:search" content="Personal portfolio for Abhinath A S, Full Stack Developer. A hero with an animated particle network, then an About bio and a grid of technical skill cards, in dark navy and electric blue.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav" aria-label="Main">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#home">Abhinath A S</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#work">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="hero" id="home">
+    <canvas id="particles" aria-hidden="true"></canvas>
+
+    <div class="hero-content">
+      <h1 class="name">Abhinath A S</h1>
+      <p class="title">Full Stack Developer</p>
+      <p class="tagline">I build fast, reliable web apps, from the database to the last pixel.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#work">View my work</a>
+        <a class="btn btn-secondary" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </main>
+
+  <section class="section" id="about" aria-labelledby="about-heading">
+    <div class="wrap about">
+      <h2 id="about-heading">About me</h2>
+      <div class="bio">
+        <p>I'm a full stack developer who likes taking an idea all the way from a rough sketch to a working product. I design the data model, write the API and build the interface people actually use, so the pieces fit together from the start.</p>
+        <p>I care about code that's easy to read and apps that stay fast as they grow. When I'm not shipping features, I'm usually learning a new tool, tidying up an old project or working out why something broke so it doesn't break again.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills" aria-labelledby="skills-heading">
+    <div class="wrap">
+      <h2 id="skills-heading">Technical skills</h2>
+      <ul class="skills">
+        <li class="skill"><span class="skill-name">HTML</span><span class="skill-type">Frontend</span></li>
+        <li class="skill"><span class="skill-name">CSS</span><span class="skill-type">Frontend</span></li>
+        <li class="skill"><span class="skill-name">JavaScript</span><span class="skill-type">Language</span></li>
+        <li class="skill"><span class="skill-name">React</span><span class="skill-type">Frontend</span></li>
+        <li class="skill"><span class="skill-name">Node.js</span><span class="skill-type">Backend</span></li>
+        <li class="skill"><span class="skill-name">Express</span><span class="skill-type">Backend</span></li>
+        <li class="skill"><span class="skill-name">Python</span><span class="skill-type">Language</span></li>
+        <li class="skill"><span class="skill-name">REST APIs</span><span class="skill-type">Backend</span></li>
+        <li class="skill"><span class="skill-name">PostgreSQL</span><span class="skill-type">Database</span></li>
+        <li class="skill"><span class="skill-name">MongoDB</span><span class="skill-type">Database</span></li>
+        <li class="skill"><span class="skill-name">Git</span><span class="skill-type">Tooling</span></li>
+        <li class="skill"><span class="skill-name">Docker</span><span class="skill-type">Tooling</span></li>
+      </ul>
+    </div>
+  </section>
+     12
+  <section class="section" id="work" aria-labelledby="work-heading">
+    <div class="wrap">
+      <h2 id="work-heading">Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Task Tracker</h3>
+          <p>A team to-do board with sign-in, drag-and-drop columns and due date reminders.</p>
+          <ul class="stack" aria-label="Tech stack"><li>React</li><li>Node.js</li><li>MongoDB</li></ul>
+          <a class="btn btn-secondary project-link" href="#" data-placeholder>View Project</a>
+          <p class="project-note" role="status"></p>
+        </article>
+        <article class="project">
+          <h3>Online Store</h3>
+          <p>A small shop with product search, a cart, checkout flow and an admin page for stock.</p>
+          <ul class="stack" aria-label="Tech stack"><li>JavaScript</li><li>Express</li><li>PostgreSQL</li></ul>
+          <a class="btn btn-secondary project-link" href="#" data-placeholder>View Project</a>
+          <p class="project-note" role="status"></p>
+        </article>
+        <article class="project">
+          <h3>Weather Dashboard</h3>
+          <p>Live forecasts for saved cities, with simple charts and a layout that works on phones.</p>
+          <ul class="stack" aria-label="Tech stack"><li>HTML</li><li>CSS</li><li>REST APIs</li></ul>
+          <a class="btn btn-secondary project-link" href="#" data-placeholder>View Project</a>
+          <p class="project-note" role="status"></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-heading">
+    <div class="wrap about">
+      <h2 id="contact-heading">Contact</h2>
+      <form class="contact-form" id="contact-form">
+        <label for="contact-name">Name</label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" required>
+        <label for="contact-email">Email</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" required>
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="5" required></textarea>
+        <button class="btn btn-primary" type="submit">Send message</button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Abhinath A S. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
